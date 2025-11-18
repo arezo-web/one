@@ -1,0 +1,574 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Candidates - CareerHub</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/Candidates.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container navbar-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-briefcase"></i>
+                CareerHub
+            </a>
+            
+            <div class="menu-toggle" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </div>
+            
+            <ul class="nav-menu" id="navMenu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="find-job.html" class="nav-link">Find Job</a>
+                </li>
+                <li class="nav-item">
+                    <a href="employers.html" class="nav-link">Employers</a>
+                </li>
+                <li class="nav-item">
+                    <a href="candidates.html" class="nav-link active" id="book">Candidates</a>
+                </li>
+                <li class="nav-item">
+                    <a href="blog.html" class="nav-link">Blog</a>
+                </li>
+                <li class="nav-item dropdown">
+                    <a href="#" class="nav-link">Pages <i class="fas fa-chevron-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="about.html" class="dropdown-item">About</a></li>
+                        <li><a href="pricing.html" class="dropdown-item">Pricing</a></li>
+                        <li><a href="faq.html" class="dropdown-item">FAQ</a></li>
+                        <li><a href="terms.html" class="dropdown-item">Terms</a></li>
+                        <li><a href="contact.html" class="dropdown-item">Contact</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="btn btn-outline">Sign In</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="btn btn-primary">Post a Job</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Find Top Talent</h1>
+            <p>Discover skilled professionals ready to join your team. Browse through thousands of qualified candidates.</p>
+            <a href="single candidate .html" class="btn btn-primary">Browse Candidates</a>
+        </div>
+    </section>
+
+    <!-- Search Section -->
+    <section class="container">
+        <div class="search-section">
+            <form class="search-form">
+                <div class="form-group">
+                    <i class="fas fa-search"></i>
+                    <input type="text" class="form-control" placeholder="Job title, skills, or keywords...">
+                </div>
+                <div class="form-group">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <input type="text" class="form-control" placeholder="City, state or zip code">
+                </div>
+                <div class="form-group">
+                    <i class="fas fa-briefcase"></i>
+                    <select class="form-control">
+                        <option>Experience Level</option>
+                        <option>Entry Level</option>
+                        <option>Mid Level</option>
+                        <option>Senior Level</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn btn-primary">Search Candidates</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="section stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <h3>50,000+</h3>
+                    <p>Active Candidates</p>
+                </div>
+                <div class="stat-item">
+                    <h3>120+</h3>
+                    <p>Job Categories</p>
+                </div>
+                <div class="stat-item">
+                    <h3>85%</h3>
+                    <p>Hiring Success Rate</p>
+                </div>
+                <div class="stat-item">
+                    <h3>4.8/5</h3>
+                    <p>Employer Satisfaction</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <section class="container" id="candidates">
+        <div class="main-content">
+            <!-- Filters Sidebar -->
+            <aside class="filters-sidebar">
+                <div class="filter-group">
+                    <h3 class="filter-title">Experience Level <a href="#">Clear</a></h3>
+                    <div class="filter-options">
+                        <div class="filter-option">
+                            <input type="checkbox" id="entry-level" checked>
+                            <label for="entry-level">Entry Level (0-2 years)</label>
+                        </div>
+                        <div class="filter-option">
+                            <input type="checkbox" id="mid-level" checked>
+                            <label for="mid-level">Mid Level (3-5 years)</label>
+                        </div>
+                        <div class="filter-option">
+                            <input type="checkbox" id="senior-level">
+                            <label for="senior-level">Senior Level (5+ years)</label>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="filter-group">
+                    <h3 class="filter-title">Education</h3>
+                    <div class="filter-options">
+                        <div class="filter-option">
+                            <input type="checkbox" id="high-school">
+                            <label for="high-school">High School</label>
+                        </div>
+                        <div class="filter-option">
+                            <input type="checkbox" id="bachelors" checked>
+                            <label for="bachelors">Bachelor's Degree</label>
+                        </div>
+                        <div class="filter-option">
+                            <input type="checkbox" id="masters">
+                            <label for="masters">Master's Degree</label>
+                        </div>
+                        <div class="filter-option">
+                            <input type="checkbox" id="phd">
+                            <label for="phd">PhD</label>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="filter-group">
+                    <h3 class="filter-title">Salary Expectations</h3>
+                    <div class="salary-range">
+                        <div class="range-inputs">
+                            <input type="number" placeholder="Min" value="40000">
+                            <input type="number" placeholder="Max" value="120000">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="filter-group">
+                    <h3 class="filter-title">Location</h3>
+                    <div class="filter-options">
+                        <div class="filter-option">
+                            <input type="checkbox" id="new-york">
+                            <label for="new-york">New York</label>
+                        </div>
+                        <div class="filter-option">
+                            <input type="checkbox" id="san-francisco" checked>
+                            <label for="san-francisco">San Francisco</label>
+                        </div>
+                        <div class="filter-option">
+                            <input type="checkbox" id="los-angeles">
+                            <label for="los-angeles">Los Angeles</label>
+                        </div>
+                        <div class="filter-option">
+                            <input type="checkbox" id="chicago">
+                            <label for="chicago">Chicago</label>
+                        </div>
+                        <div class="filter-option">
+                            <input type="checkbox" id="remote-work" checked>
+                            <label for="remote-work">Remote Work</label>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="filter-group">
+                    <h3 class="filter-title">Skills</h3>
+                    <div class="filter-options">
+                        <div class="filter-option">
+                            <input type="checkbox" id="javascript" checked>
+                            <label for="javascript">JavaScript</label>
+                        </div>
+                        <div class="filter-option">
+                            <input type="checkbox" id="python">
+                            <label for="python">Python</label>
+                        </div>
+                        <div class="filter-option">
+                            <input type="checkbox" id="react">
+                            <label for="react">React</label>
+                        </div>
+                        <div class="filter-option">
+                            <input type="checkbox" id="nodejs">
+                            <label for="nodejs">Node.js</label>
+                        </div>
+                        <div class="filter-option">
+                            <input type="checkbox" id="ux-design">
+                            <label for="ux-design">UX Design</label>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="btn btn-primary" style="width: 100%;">Apply Filters</button>
+            </aside>
+
+            <!-- Candidates Listing -->
+            <div class="candidates-listing">
+                <div class="candidates-header">
+                    <div class="candidates-count">Showing 1-8 of 245 candidates</div>
+                    <div class="sort-options">
+                        <select>
+                            <option>Most Relevant</option>
+                            <option>Newest</option>
+                            <option>Highest Experience</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Candidate Card 1 -->
+                <div class="candidate-card featured">
+                    <div class="candidate-avatar">
+                        <i class="fas fa-user"></i>
+                        <div class="candidate-status"></div>
+                    </div>
+                    <div class="candidate-content">
+                        <div class="candidate-header">
+                            <div>
+                                <h3 class="candidate-name">Sarah Johnson <span class="candidate-badge">Featured</span></h3>
+                                <p class="candidate-title">Senior UX Designer</p>
+                                <div class="candidate-location">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                    <span>San Francisco, CA • Open to Remote</span>
+                                </div>
+                            </div>
+                            <div class="candidate-salary">$120,000 - $150,000</div>
+                        </div>
+                        <div class="candidate-meta">
+                            <span class="candidate-tag">5+ Years Experience</span>
+                            <span class="candidate-tag">Available Immediately</span>
+                            <span class="candidate-tag">Top Rated</span>
+                        </div>
+                        <p class="candidate-description">Creative and detail-oriented UX Designer with 5+ years of experience creating intuitive user interfaces for web and mobile applications. Passionate about user-centered design and solving complex problems.</p>
+                        <div class="candidate-skills">
+                            <span class="skill-tag">Figma</span>
+                            <span class="skill-tag">Sketch</span>
+                            <span class="skill-tag">Adobe XD</span>
+                            <span class="skill-tag">User Research</span>
+                            <span class="skill-tag">Prototyping</span>
+                        </div>
+                        <div class="candidate-footer">
+                            <div class="last-active">Last active: 2 days ago</div>
+                            <a href="single candidate .html" class="btn btn-primary">View Profile</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Candidate Card 2 -->
+                <div class="candidate-card">
+                    <div class="candidate-avatar">
+                        <i class="fas fa-user"></i>
+                        <div class="candidate-status"></div>
+                    </div>
+                    <div class="candidate-content">
+                        <div class="candidate-header">
+                            <div>
+                                <h3 class="candidate-name">Michael Chen</h3>
+                                <p class="candidate-title">Full Stack Developer</p>
+                                <div class="candidate-location">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                    <span>New York, NY • Open to Relocation</span>
+                                </div>
+                            </div>
+                            <div class="candidate-salary">$100,000 - $130,000</div>
+                        </div>
+                        <div class="candidate-meta">
+                            <span class="candidate-tag">4 Years Experience</span>
+                            <span class="candidate-tag">Available in 2 weeks</span>
+                        </div>
+                        <p class="candidate-description">Full Stack Developer with expertise in JavaScript, React, and Node.js. Experienced in building scalable web applications and working in agile environments. Strong problem-solving skills and attention to detail.</p>
+                        <div class="candidate-skills">
+                            <span class="skill-tag">JavaScript</span>
+                            <span class="skill-tag">React</span>
+                            <span class="skill-tag">Node.js</span>
+                            <span class="skill-tag">MongoDB</span>
+                            <span class="skill-tag">AWS</span>
+                        </div>
+                        <div class="candidate-footer">
+                            <div class="last-active">Last active: 1 day ago</div>
+                            <a href="single candidate .html" class="btn btn-primary">View Profile</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Candidate Card 3 -->
+                <div class="candidate-card">
+                    <div class="candidate-avatar">
+                        <i class="fas fa-user"></i>
+                        <div class="candidate-status"></div>
+                    </div>
+                    <div class="candidate-content">
+                        <div class="candidate-header">
+                            <div>
+                                <h3 class="candidate-name">Emily Rodriguez</h3>
+                                <p class="candidate-title">Product Manager</p>
+                                <div class="candidate-location">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                    <span>Chicago, IL • Remote Only</span>
+                                </div>
+                            </div>
+                            <div class="candidate-salary">$110,000 - $140,000</div>
+                        </div>
+                        <div class="candidate-meta">
+                            <span class="candidate-tag">6+ Years Experience</span>
+                            <span class="candidate-tag">Available Immediately</span>
+                        </div>
+                        <p class="candidate-description">Strategic Product Manager with a track record of successfully launching products that drive business growth. Skilled in market research, product strategy, and cross-functional team leadership.</p>
+                        <div class="candidate-skills">
+                            <span class="skill-tag">Product Strategy</span>
+                            <span class="skill-tag">Market Research</span>
+                            <span class="skill-tag">Agile Methodology</span>
+                            <span class="skill-tag">Data Analysis</span>
+                            <span class="skill-tag">Stakeholder Management</span>
+                        </div>
+                        <div class="candidate-footer">
+                            <div class="last-active">Last active: 3 days ago</div>
+                            <a href="single candidate .html" class="btn btn-primary">View Profile</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Candidate Card 4 -->
+                <div class="candidate-card">
+                    <div class="candidate-avatar">
+                        <i class="fas fa-user"></i>
+                        <div class="candidate-status"></div>
+                    </div>
+                    <div class="candidate-content">
+                        <div class="candidate-header">
+                            <div>
+                                <h3 class="candidate-name">David Kim</h3>
+                                <p class="candidate-title">Data Scientist</p>
+                                <div class="candidate-location">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                    <span>Boston, MA • Hybrid</span>
+                                </div>
+                            </div>
+                            <div class="candidate-salary">$115,000 - $145,000</div>
+                        </div>
+                        <div class="candidate-meta">
+                            <span class="candidate-tag">3 Years Experience</span>
+                            <span class="candidate-tag">Available in 1 month</span>
+                        </div>
+                        <p class="candidate-description">Data Scientist with strong analytical skills and experience in machine learning, statistical analysis, and data visualization. Passionate about deriving insights from data to drive business decisions.</p>
+                        <div class="candidate-skills">
+                            <span class="skill-tag">Python</span>
+                            <span class="skill-tag">Machine Learning</span>
+                            <span class="skill-tag">SQL</span>
+                            <span class="skill-tag">Tableau</span>
+                            <span class="skill-tag">TensorFlow</span>
+                        </div>
+                        <div class="candidate-footer">
+                            <div class="last-active">Last active: 5 days ago</div>
+                            <a href="single candidate .html" class="btn btn-primary">View Profile</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Candidate Card 5 -->
+                <div class="candidate-card">
+                    <div class="candidate-avatar">
+                        <i class="fas fa-user"></i>
+                        <div class="candidate-status"></div>
+                    </div>
+                    <div class="candidate-content">
+                        <div class="candidate-header">
+                            <div>
+                                <h3 class="candidate-name">Jessica Williams</h3>
+                                <p class="candidate-title">Marketing Manager</p>
+                                <div class="candidate-location">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                    <span>Austin, TX • Open to Remote</span>
+                                </div>
+                            </div>
+                            <div class="candidate-salary">$85,000 - $110,000</div>
+                        </div>
+                        <div class="candidate-meta">
+                            <span class="candidate-tag">5 Years Experience</span>
+                            <span class="candidate-tag">Available Immediately</span>
+                        </div>
+                        <p class="candidate-description">Results-driven Marketing Manager with expertise in digital marketing, brand strategy, and campaign management. Proven ability to increase brand awareness and drive revenue growth.</p>
+                        <div class="candidate-skills">
+                            <span class="skill-tag">Digital Marketing</span>
+                            <span class="skill-tag">SEO/SEM</span>
+                            <span class="skill-tag">Content Strategy</span>
+                            <span class="skill-tag">Social Media</span>
+                            <span class="skill-tag">Analytics</span>
+                        </div>
+                        <div class="candidate-footer">
+                            <div class="last-active">Last active: 1 week ago</div>
+                            <a href="single candidate .html" class="btn btn-primary">View Profile</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Candidate Card 6 -->
+                <div class="candidate-card">
+                    <div class="candidate-avatar">
+                        <i class="fas fa-user"></i>
+                        <div class="candidate-status"></div>
+                    </div>
+                    <div class="candidate-content">
+                        <div class="candidate-header">
+                            <div>
+                                <h3 class="candidate-name">Robert Taylor</h3>
+                                <p class="candidate-title">DevOps Engineer</p>
+                                <div class="candidate-location">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                    <span>Seattle, WA • Remote Only</span>
+                                </div>
+                            </div>
+                            <div class="candidate-salary">$105,000 - $135,000</div>
+                        </div>
+                        <div class="candidate-meta">
+                            <span class="candidate-tag">4 Years Experience</span>
+                            <span class="candidate-tag">Available in 2 weeks</span>
+                        </div>
+                        <p class="candidate-description">DevOps Engineer with expertise in CI/CD pipelines, cloud infrastructure, and automation. Experienced in AWS, Docker, Kubernetes, and infrastructure as code. Passionate about improving development workflows.</p>
+                        <div class="candidate-skills">
+                            <span class="skill-tag">AWS</span>
+                            <span class="skill-tag">Docker</span>
+                            <span class="skill-tag">Kubernetes</span>
+                            <span class="skill-tag">Terraform</span>
+                            <span class="skill-tag">Jenkins</span>
+                        </div>
+                        <div class="candidate-footer">
+                            <div class="last-active">Last active: 2 days ago</div>
+                            <a href="single candidate .html" class="btn btn-primary">View Profile</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Pagination -->
+        <div class="pagination">
+            <div class="pagination-item active">1</div>
+            <div class="pagination-item">2</div>
+            <div class="pagination-item">3</div>
+            <div class="pagination-item">4</div>
+            <div class="pagination-item">5</div>
+            <div class="pagination-item">Next</div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="container">
+        <div class="cta">
+            <h2>Ready to Find Your Next Team Member?</h2>
+            <p>Join thousands of companies that have found their perfect candidates through CareerHub</p>
+            <a href="#" class="btn btn-primary">Start Hiring Today</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>CareerHub</h3>
+                    <p>Connecting talent with opportunity. Find your dream job or the perfect candidate with our platform.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>For Candidates</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Browse Jobs</a></li>
+                        <li><a href="#">Browse Categories</a></li>
+                        <li><a href="#">Candidate Dashboard</a></li>
+                        <li><a href="#">Job Alerts</a></li>
+                        <li><a href="#">My Bookmarks</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>For Employers</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Browse Candidates</a></li>
+                        <li><a href="#">Employer Dashboard</a></li>
+                        <li><a href="#">Add Job</a></li>
+                        <li><a href="#">Job Packages</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Contact Us</h3>
+                    <ul class="footer-links">
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Career Street, Job City</li>
+                        <li><i class="fas fa-phone"></i> +1 234 567 8900</li>
+                        <li><i class="fas fa-envelope"></i> info@careerhub.com</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2023 CareerHub. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Menu Toggle
+        const menuToggle = document.getElementById('menuToggle');
+        const navMenu = document.getElementById('navMenu');
+        
+        menuToggle.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+        });
+
+        // Candidate Card Animation on Scroll
+        const candidateCards = document.querySelectorAll('.candidate-card');
+        
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.animation = 'fadeIn 0.5s ease forwards';
+                }
+            });
+        }, { threshold: 0.1 });
+        
+        candidateCards.forEach(card => {
+            card.style.opacity = '0';
+            observer.observe(card);
+        });
+
+        // Filter functionality (basic implementation)
+        const filterOptions = document.querySelectorAll('.filter-option input');
+        
+        filterOptions.forEach(option => {
+            option.addEventListener('change', function() {
+                // In a real application, this would filter the candidate listings
+                console.log('Filter changed:', this.id, this.checked);
+            });
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pricing Plans | JobPortal</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+    <!-- Header Section -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <i class="fas fa-briefcase"></i>
+                    <span>JobPortal</span>
+                </div>
+                <nav>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                       <li><a href="about.html">About</a></li>
+                        <li><a href="pricing.html" id="buu">Pricing</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                        <li><a href="terms.html">Terms</a></li>
+                        <li><a href="contact.html" class="active">Contact</a></li>
+                    </ul>
+                </nav>
+                <div class="auth-buttons">
+                    <button class="btn btn-outline">Sign In</button>
+                    <button class="btn btn-filled">Sign Up</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="pricing-hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Simple, Transparent Pricing</h1>
+                <p>Choose the perfect plan for your hiring needs. All plans include our core features with no hidden fees.</p>
+                <div class="toggle-container">
+                    <span>Monthly</span>
+                    <label class="toggle">
+                        <input type="checkbox" id="billing-toggle">
+                        <span class="slider"></span>
+                    </label>
+                    <span>Annual <span class="discount-badge">Save 20%</span></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Plans -->
+    <section class="pricing-plans">
+        <div class="container">
+            <h2 class="section-title">Choose Your Plan</h2>
+            <div class="plans-container">
+                <!-- Basic Plan -->
+                <div class="pricing-card ">
+                    <div class="plan-icon">
+                        <i class="fas fa-user"></i>
+                    </div>
+                    <h3 class="plan-name">Basic</h3>
+                    <p class="plan-description">Perfect for small businesses and startups</p>
+                    <div class="plan-price">
+                        <div class="price-amount monthly-price">$29</div>
+                        <div class="price-amount annual-price" style="display: none;">$23<span style="font-size: 1.5rem;">.20</span></div>
+                        <div class="price-period monthly-price">per month</div>
+                        <div class="price-period annual-price" style="display: none;">per month, billed annually</div>
+                    </div>
+                    <ul class="plan-features">
+                        <li><i class="fas fa-check"></i> Post up to 5 jobs</li>
+                        <li><i class="fas fa-check"></i> 50 candidate applications</li>
+                        <li><i class="fas fa-check"></i> Basic analytics dashboard</li>
+                        <li><i class="fas fa-check"></i> Email support</li>
+                        <li class="disabled"><i class="fas fa-times"></i> Advanced candidate filtering</li>
+                        <li class="disabled"><i class="fas fa-times"></i> Custom career page</li>
+                        <li class="disabled"><i class="fas fa-times"></i> AI-powered matching</li>
+                    </ul>
+                    <button class="plan-button">Get Started</button>
+                </div>
+                
+                <!-- Professional Plan -->
+                <div class="pricing-card popular ">
+                    <div class="popular-badge">MOST POPULAR</div>
+                    <div class="plan-icon">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <h3 class="plan-name">Professional</h3>
+                    <p class="plan-description">Ideal for growing companies</p>
+                    <div class="plan-price">
+                        <div class="price-amount monthly-price">$79</div>
+                        <div class="price-amount annual-price" style="display: none;">$63<span style="font-size: 1.5rem;">.20</span></div>
+                        <div class="price-period monthly-price">per month</div>
+                        <div class="price-period annual-price" style="display: none;">per month, billed annually</div>
+                    </div>
+                    <ul class="plan-features">
+                        <li><i class="fas fa-check"></i> Post up to 20 jobs</li>
+                        <li><i class="fas fa-check"></i> 500 candidate applications</li>
+                        <li><i class="fas fa-check"></i> Advanced analytics dashboard</li>
+                        <li><i class="fas fa-check"></i> Priority email & chat support</li>
+                        <li><i class="fas fa-check"></i> Advanced candidate filtering</li>
+                        <li><i class="fas fa-check"></i> Custom career page</li>
+                        <li class="disabled"><i class="fas fa-times"></i> AI-powered matching</li>
+                    </ul>
+                    <button class="plan-button">Get Started</button>
+                </div>
+                
+                <!-- Enterprise Plan -->
+                <div class="pricing-card ">
+                    <div class="plan-icon">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <h3 class="plan-name">Enterprise</h3>
+                    <p class="plan-description">For large organizations with complex needs</p>
+                    <div class="plan-price">
+                        <div class="price-amount monthly-price">$199</div>
+                        <div class="price-amount annual-price" style="display: none;">$159<span style="font-size: 1.5rem;">.20</span></div>
+                        <div class="price-period monthly-price">per month</div>
+                        <div class="price-period annual-price" style="display: none;">per month, billed annually</div>
+                    </div>
+                    <ul class="plan-features">
+                        <li><i class="fas fa-check"></i> Unlimited job posts</li>
+                        <li><i class="fas fa-check"></i> Unlimited candidate applications</li>
+                        <li><i class="fas fa-check"></i> Advanced analytics dashboard</li>
+                        <li><i class="fas fa-check"></i> 24/7 phone & dedicated support</li>
+                        <li><i class="fas fa-check"></i> Advanced candidate filtering</li>
+                        <li><i class="fas fa-check"></i> Custom career page</li>
+                        <li><i class="fas fa-check"></i> AI-powered matching</li>
+                    </ul>
+                    <button class="plan-button">Contact Sales</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Comparison -->
+    <section class="features-comparison">
+        <div class="container">
+            <h2 class="section-title">Plan Comparison</h2>
+            <table class="comparison-table">
+                <thead>
+                    <tr>
+                        <th class="feature-name">Feature</th>
+                        <th>Basic</th>
+                        <th>Professional</th>
+                        <th>Enterprise</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="feature-name">Job Posts</td>
+                        <td>5</td>
+                        <td>20</td>
+                        <td>Unlimited</td>
+                        </tr>
+                    <tr>
+                        <td class="feature-name">Candidate Applications</td>
+                        <td>50/month</td>
+                        <td>500/month</td>
+                        <td>Unlimited</td>
+                    </tr>
+                    <tr>
+                        <td class="feature-name">Analytics Dashboard</td>
+                        <td><i class="fas fa-check"></i></td>
+                        <td><i class="fas fa-check"></i></td>
+                        <td><i class="fas fa-check"></i></td>
+                    </tr>
+                    <tr>
+                        <td class="feature-name">Candidate Filtering</td>
+                        <td><i class="fas fa-times"></i></td>
+                        <td><i class="fas fa-check"></i></td>
+                        <td><i class="fas fa-check"></i></td>
+                    </tr>
+                    <tr>
+                        <td class="feature-name">Custom Career Page</td>
+                        <td><i class="fas fa-times"></i></td>
+                        <td><i class="fas fa-check"></i></td>
+                        <td><i class="fas fa-check"></i></td>
+                    </tr>
+                    <tr>
+                        <td class="feature-name">AI-Powered Matching</td>
+                        <td><i class="fas fa-times"></i></td>
+                        <td><i class="fas fa-times"></i></td>
+                        <td><i class="fas fa-check"></i></td>
+                    </tr>
+                    <tr>
+                        <td class="feature-name">Support</td>
+                        <td>Email</td>
+                        <td>Priority Email & Chat</td>
+                        <td>24/7 Phone & Dedicated</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="container">
+            <h2 class="section-title">Frequently Asked Questions</h2>
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Can I change my plan later?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes, you can upgrade or downgrade your plan at any time. When upgrading, you'll be charged the prorated difference for the remainder of your billing cycle. When downgrading, the changes will take effect at the start of your next billing cycle.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Is there a free trial available?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes, we offer a 14-day free trial for our Professional plan. No credit card is required to start your trial. You'll have full access to all Professional features during the trial period.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>What payment methods do you accept?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>We accept all major credit cards (Visa, MasterCard, American Express), PayPal, and bank transfers for annual plans. All payments are securely processed through our payment provider.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Do you offer discounts for non-profits?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes, we offer a 25% discount for registered non-profit organizations. Please contact our sales team with proof of your non-profit status to receive this discount.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Can I cancel my subscription anytime?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes, you can cancel your subscription at any time. If you cancel during a billing cycle, you'll continue to have access to your plan until the end of that billing period. We don't charge cancellation fees.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <h2>Ready to Transform Your Hiring Process?</h2>
+            <p>Join thousands of companies who have found their perfect hires with JobPortal. Start your free trial today.</p>
+            <div class="cta-buttons">
+                <button class="btn btn-light">Start Free Trial</button>
+                <button class="btn btn-dark">Schedule a Demo</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>JobPortal</h3>
+                    <p>Connecting talented professionals with great companies. Find your dream job or ideal candidate with our platform.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>For Job Seekers</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Browse Jobs</a></li>
+                        <li><a href="#">Career Insights</a></li>
+                        <li><a href="#">Resume Builder</a></li>
+                        <li><a href="#">Job Alerts</a></li>
+                        <li><a href="#">Career Advice</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>For Employers</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Post a Job</a></li>
+                        <li><a href="#">Browse Candidates</a></li>
+                        <li><a href="#">Pricing Plans</a></li>
+                        <li><a href="#">Employer Resources</a></li>
+                        <li><a href="#">HR Solutions</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Contact Us</h3>
+                    <ul class="footer-links">
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Business Ave, Suite 100</li>
+                        <li><i class="fas fa-phone"></i> +1 (555) 123-4567</li>
+                        <li><i class="fas fa-envelope"></i> info@jobportal.com</li>
+                        </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2023 JobPortal. All rights reserved. | <a href="#" style="color: rgba(255,255,255,0.7);">Privacy Policy</a> | <a href="#" style="color: rgba(255,255,255,0.7);">Terms of Service</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Animation on scroll
+        document.addEventListener('DOMContentLoaded', function() {
+            const animatedElements = document.querySelectorAll('.');
+            
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('animated');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.1 });
+            
+            animatedElements.forEach(el => {
+                observer.observe(el);
+            });
+            
+            // Billing toggle functionality
+            const billingToggle = document.getElementById('billing-toggle');
+            const monthlyPrices = document.querySelectorAll('.monthly-price');
+            const annualPrices = document.querySelectorAll('.annual-price');
+            
+            billingToggle.addEventListener('change', function() {
+                if (this.checked) {
+                    // Switch to annual pricing
+                    monthlyPrices.forEach(price => price.style.display = 'none');
+                    annualPrices.forEach(price => price.style.display = 'block');
+                } else {
+                    // Switch to monthly pricing
+                    monthlyPrices.forEach(price => price.style.display = 'block');
+                    annualPrices.forEach(price => price.style.display = 'none');
+                }
+            });
+            
+            // FAQ accordion functionality
+            const faqItems = document.querySelectorAll('.faq-item');
+            
+            faqItems.forEach(item => {
+                const question = item.querySelector('.faq-question');
+                
+                question.addEventListener('click', () => {
+                    // Close all other items
+                    faqItems.forEach(otherItem => {
+                        if (otherItem !== item) {
+                            otherItem.classList.remove('active');
+                        }
+                    });
+                    
+                    // Toggle current item
+                    item.classList.toggle('active');
+                });
+            });
+            
+            // Plan button interactions
+            const planButtons = document.querySelectorAll('.plan-button');
+            
+            planButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    const planName = this.closest('.pricing-card').querySelector('.plan-name').textContent;
+                    
+                    if (planName === 'Enterprise') {
+                        alert('Thank you for your interest in our Enterprise plan! Our sales team will contact you shortly.');
+                    } else {
+                        alert(You 've selected the ${planName} plan. Redirecting to checkout...');
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>

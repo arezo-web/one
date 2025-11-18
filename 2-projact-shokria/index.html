@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CareerHub - Find Your Dream Job</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+     <link rel="stylesheet" href="css/style.css">
+ 
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container navbar-container">
+            <a href="#" class="logo">
+                <i class="fas fa-briefcase"></i>
+                CareerHub
+            </a>
+            
+            <div class="menu-toggle" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </div>
+            
+            <ul class="nav-menu" id="navMenu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link" id="book">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="findjob.html" class="nav-link">Find Job</a>
+                </li>
+                <li class="nav-item">
+                    <a href="employers.html" class="nav-link">Employers</a>
+                </li>
+                <li class="nav-item">
+                    <a href="candidates.html" class="nav-link">Candidates</a>
+                </li>
+                <li class="nav-item">
+                    <a href="blog.html" class="nav-link">Blog</a>
+                </li>
+                <li class="nav-item dropdown">
+                    <a href="#" class="nav-link">Pages <i class="fas fa-chevron-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="about.html" class="dropdown-item">About</a></li>
+                        <li><a href="pricing.html" class="dropdown-item">Pricing</a></li>
+                        <li><a href="faq.html" class="dropdown-item">FAQ</a></li>
+                        <li><a href="terms.html" class="dropdown-item">Terms</a></li>
+                        <li><a href="contact.html" class="dropdown-item">Contact</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="btn btn-outline">Sign In</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="btn btn-primary">Post a Job</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <h1>Find Your Dream Job With CareerHub</h1>
+                <p>Discover thousands of job opportunities from top companies. Start your career journey today!</p>
+                <div class="hero-btns">
+                    <a href="#" class="btn btn-primary">Find Jobs</a>
+                    <a href="#" class="btn btn-outline">Upload Resume</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img  class="a" src="https://img.freepik.com/premium-vector/search-job-find-vacancy-employment-go-career-people-seek-vacancy-search-new-work-internet_352905-871.jpg?semt=ais_hybrid&w=740&q=80" alt="Career Illustration">
+            </div>
+        </div>
+    </section>
+
+    <!-- Search Section -->
+    <section class="container">
+        <div class="search-section">
+            <form class="search-form">
+                <div class="form-group">
+                    <i class="fas fa-search"></i>
+                    <input type="text" class="form-control" placeholder="Job title, keywords...">
+                </div>
+                <div class="form-group">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <input type="text" class="form-control" placeholder="City, state or zip code">
+                </div>
+                <div class="form-group">
+                    <i class="fas fa-briefcase"></i>
+                    <select class="form-control">
+                        <option>Job Category</option>
+                        <option>Technology</option>
+                        <option>Finance</option>
+                        <option>Healthcare</option>
+                        <option>Education</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn btn-primary">Search Jobs</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Browse Job Categories</h2>
+                <p>Explore opportunities in various fields and industries</p>
+            </div>
+            
+            <div class="categories-grid">
+                <div class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h3>Technology</h3>
+                    <p>Software development, IT support, cybersecurity and more</p>
+                    <a href="#" class="btn btn-outline">View Jobs</a>
+                </div>
+                
+                <div class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Finance</h3>
+                    <p>Accounting, banking, investment, and financial analysis</p>
+                    <a href="#" class="btn btn-outline">View Jobs</a>
+                </div>
+                
+                <div class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-stethoscope"></i>
+                    </div>
+                    <h3>Healthcare</h3>
+                    <p>Medical, nursing, pharmaceuticals, and healthcare admin</p>
+                    <a href="#" class="btn btn-outline">View Jobs</a>
+                </div>
+                
+                <div class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>Education</h3>
+                    <p>Teaching, administration, research, and educational support</p>
+                    <a href="#" class="btn btn-outline">View Jobs</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Jobs Section -->
+    <section class="section" style="background-color: #f1f5f9;">
+        <div class="container">
+            <div class="section-title">
+                <h2>Featured Jobs</h2>
+                <p>Hand-picked opportunities from top employers</p>
+            </div>
+            
+            <div class="jobs-slider">
+                <div class="jobs-container" id="jobsContainer">
+                    <div class="jobs-card">
+                        <div class="job-header">
+                            <div class="company-logo">
+                                <i class="fab fa-google"></i>
+                            </div>
+                            <div class="job-info">
+                                <h3>Senior UX Designer</h3>
+                                <p>Google • Mountain View, CA</p>
+                            </div>
+                        </div>
+                        <div class="job-details">
+                            <span class="job-tag">Full Time</span>
+                            <span class="job-tag">Remote</span>
+                            <span class="job-tag">Design</span>
+                        </div>
+                        <div class="job-footer">
+                            <span class="salary">$120,000 - $150,000</span>
+                            <a href="#" class="btn btn-primary">Apply Now</a>
+                        </div>
+                    </div>
+                    
+                    <div class="jobs-card">
+                        <div class="job-header">
+                            <div class="company-logo">
+                                <i class="fab fa-microsoft"></i>
+                            </div>
+                            <div class="job-info">
+                                <h3>Software Engineer</h3>
+                                <p>Microsoft • Redmond, WA</p>
+                            </div>
+                        </div>
+                        <div class="job-details">
+                            <span class="job-tag">Full Time</span>
+                            <span class="job-tag">On-site</span>
+                            <span class="job-tag">Engineering</span>
+                        </div>
+                        <div class="job-footer">
+                            <span class="salary">$110,000 - $140,000</span>
+                            <a href="#" class="btn btn-primary">Apply Now</a>
+                        </div>
+                    </div>
+                    
+                    <div class="jobs-card">
+                        <div class="job-header">
+                            <div class="company-logo">
+                                <i class="fab fa-apple"></i>
+                            </div>
+                            <div class="job-info">
+                                <h3>Product Manager</h3>
+                                <p>Apple • Cupertino, CA</p>
+                            </div>
+                        </div>
+                        <div class="job-details">
+                            <span class="job-tag">Full Time</span>
+                            <span class="job-tag">Hybrid</span>
+                            <span class="job-tag">Product</span>
+                        </div>
+                        <div class="job-footer">
+                            <span class="salary">$130,000 - $160,000</span>
+                            <a href="#" class="btn btn-primary">Apply Now</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="slider-controls">
+                    <button class="slider-btn" id="prevBtn">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    <button class="slider-btn" id="nextBtn">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="section stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <h3>10,000+</h3>
+                    <p>Jobs Available</p>
+                </div>
+                <div class="stat-item">
+                    <h3>5,000+</h3>
+                    <p>Companies Hiring</p>
+                </div>
+                <div class="stat-item">
+                    <h3>8,000+</h3>
+                    <p>Candidates Hired</p>
+                </div>
+                <div class="stat-item">
+                    <h3>95%</h3>
+                    <p>Success Rate</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="section">
+        <div class="container">
+            <div class="section-title">
+                <h2>What Our Users Say</h2>
+                <p>Success stories from job seekers and employers</p>
+            </div>
+            
+            <div class="testimonials-container">
+                <div class="testimonial-slider">
+                    <div class="testimonials" id="testimonials">
+                        <div class="testimonial">
+                            <div class="client-img">
+                                <i class="fas fa-user"></i>
+                            </div>
+                            <p>"CareerHub helped me find my dream job in just two weeks! The platform is user-friendly and the job recommendations were spot on."</p>
+                            <div class="client-info">
+                                <h4>Sarah Johnson</h4>
+                                <p>Software Engineer at TechCorp</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="container">
+        <div class="cta">
+            <h2>Ready to Take the Next Step?</h2>
+            <p>Join thousands of professionals who have found their dream jobs through CareerHub</p>
+            <div class="hero-btns">
+                <a href="#" class="btn btn-primary">Create Account</a>
+                <a href="#" class="btn btn-outline">Learn More</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>CareerHub</h3>
+                    <p>Connecting talent with opportunity. Find your dream job or the perfect candidate with our platform.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>For Candidates</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Browse Jobs</a></li>
+                        <li><a href="#">Browse Categories</a></li>
+                        <li><a href="#">Candidate Dashboard</a></li>
+                        <li><a href="#">Job Alerts</a></li>
+                        <li><a href="#">My Bookmarks</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>For Employers</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Browse Candidates</a></li>
+                        <li><a href="#">Employer Dashboard</a></li>
+                        <li><a href="#">Add Job</a></li>
+                        <li><a href="#">Job Packages</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Contact Us</h3>
+                    <ul class="footer-links">
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Career Street, Job City</li>
+                        <li><i class="fas fa-phone"></i> +1 234 567 8900</li>
+                        <li><i class="fas fa-envelope"></i> info@careerhub.com</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2023 CareerHub. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Menu Toggle
+        const menuToggle = document.getElementById('menuToggle');
+        const navMenu = document.getElementById('navMenu');
+        
+        menuToggle.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+        });
+        
+        // Job Slider
+        const jobsContainer = document.getElementById('jobsContainer');
+        const prevBtn = document.getElementById('prevBtn');
+        const nextBtn = document.getElementById('nextBtn');
+        
+        let currentPosition = 0;
+        const jobCardWidth = 330; // width + margin
+        
+        nextBtn.addEventListener('click', () => {
+            if (currentPosition > -jobCardWidth * 2) {
+                currentPosition -= jobCardWidth;
+                jobsContainer.style.transform = `translateX(${currentPosition}px)`;
+            }
+        });
+        
+        prevBtn.addEventListener('click', () => {
+            if (currentPosition < 0) {
+                currentPosition += jobCardWidth;
+                jobsContainer.style.transform = `translateX(${currentPosition}px)`;
+            }
+        });
+        
+        // Testimonial Slider
+        const testimonials = [
+            {
+                text: "CareerHub helped me find my dream job in just two weeks! The platform is user-friendly and the job recommendations were spot on.",
+                name: "Sarah Johnson",
+                position: "Software Engineer at TechCorp"
+            },
+            {
+                text: "As a hiring manager, CareerHub has streamlined our recruitment process. We found qualified candidates faster than ever before.",
+                name: "Michael Chen",
+                position: "HR Director at InnovateCo"
+            },
+            {
+                text: "The resume builder and career advice on CareerHub were invaluable in helping me transition to a new industry successfully.",
+                name: "Emily Rodriguez",
+                position: "Marketing Manager at BrandWorks"
+            }
+        ];
+        
+        const testimonialsContainer = document.getElementById('testimonials');
+        let currentTestimonial = 0;
+        
+        function showTestimonial(index) {
+            testimonialsContainer.innerHTML = `
+                <div class="testimonial">
+                    <div class="client-img">
+                        <i class="fas fa-user"></i>
+                    </div>
+                    <p>"${testimonials[index].text}"</p>
+                    <div class="client-info">
+                        <h4>${testimonials[index].name}</h4>
+                        <p>${testimonials[index].position}</p>
+                    </div>
+                </div>
+            `;
+        }
+        
+        // Initialize first testimonial
+        showTestimonial(currentTestimonial);
+        
+        // Auto rotate testimonials
+        setInterval(() => {
+            currentTestimonial = (currentTestimonial + 1) % testimonials.length;
+            showTestimonial(currentTestimonial);
+        }, 5000);
+    </script>
+</body>
+</html>

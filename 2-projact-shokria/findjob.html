@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Find Jobs - CareerHub</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container navbar-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-briefcase"></i>
+                CareerHub
+            </a>
+            
+            <div class="menu-toggle" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </div>
+            
+            <ul class="nav-menu" id="navMenu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="findjob.html" class="nav-link active" id="book">Find Job</a>
+                </li>
+                <li class="nav-item">
+                    <a href="employers.html" class="nav-link">Employers</a>
+                </li>
+                <li class="nav-item">
+                    <a href="candidates.html" class="nav-link">Candidates</a>
+                </li>
+                <li class="nav-item">
+                    <a href="blog.html" class="nav-link">Blog</a>
+                </li>
+                <li class="nav-item dropdown">
+                    <a href="#" class="nav-link">Pages <i class="fas fa-chevron-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="about.html" class="dropdown-item">About</a></li>
+                        <li><a href="pricing.html" class="dropdown-item">Pricing</a></li>
+                        <li><a href="faq.html" class="dropdown-item">FAQ</a></li>
+                        <li><a href="terms.html" class="dropdown-item">Terms</a></li>
+                        <li><a href="contact.html" class="dropdown-item">Contact</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="btn btn-outline">Sign In</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="btn btn-primary">Post a Job</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Find Your Dream Job</h1>
+            <p>Browse through thousands of job opportunities from top companies and find the perfect match for your skills and career goals.</p>
+        </div>
+    </section>
+
+    <!-- Search Section -->
+    <section class="container">
+        <div class="search-section">
+            <form class="search-form">
+                <div class="form-group">
+                    <i class="fas fa-search"></i>
+                    <input type="text" class="form-control" placeholder="Job title, keywords...">
+                </div>
+                <div class="form-group">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <input type="text" class="form-control" placeholder="City, state or zip code">
+                </div>
+                <div class="form-group">
+                    <i class="fas fa-briefcase"></i>
+                    <select class="form-control">
+                        <option>Job Category</option>
+                        <option>Technology</option>
+                        <option>Finance</option>
+                        <option>Healthcare</option>
+                        <option>Education</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn btn-primary">Search Jobs</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <section class="container">
+        <div class="main-content">
+            <!-- Filters Sidebar -->
+            <aside class="filters-sidebar">
+                <div class="filter-group">
+                    <h3 class="filter-title">Job Type <a href="single job.html">Clear</a></h3>
+                    <div class="filter-options">
+                        <div class="filter-option">
+                            <input type="checkbox" id="full-time" checked>
+                            <label for="full-time">Full Time</label>
+                        </div>
+                        <div class="filter-option">
+                            <input type="checkbox" id="part-time">
+                            <label for="part-time">Part Time</label>
+                        </div>
+                        <div class="filter-option">
+                            <input type="checkbox" id="contract">
+                            <label for="contract">Contract</label>
+                        </div>
+                        <div class="filter-option">
+                            <input type="checkbox" id="internship">
+                            <label for="internship">Internship</label>
+                        </div>
+                        <div class="filter-option">
+                            <input type="checkbox" id="remote">
+                            <label for="remote">Remote</label>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="filter-group">
+                    <h3 class="filter-title">Experience Level</h3>
+                    <div class="filter-options">
+                        <div class="filter-option">
+                            <input type="checkbox" id="entry-level" checked>
+                            <label for="entry-level">Entry Level</label>
+                        </div>
+                        <div class="filter-option">
+                            <input type="checkbox" id="mid-level" checked>
+                            <label for="mid-level">Mid Level</label>
+                        </div>
+                        <div class="filter-option">
+                            <input type="checkbox" id="senior-level">
+                            <label for="senior-level">Senior Level</label>
+                        </div>
+                        <div class="filter-option">
+                            <input type="checkbox" id="executive">
+                            <label for="executive">Executive</label>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="filter-group">
+                    <h3 class="filter-title">Salary Range</h3>
+                    <div class="salary-range">
+                        <div class="range-inputs">
+                            <input type="number" placeholder="Min" value="30000">
+                            <input type="number" placeholder="Max" value="100000">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="filter-group">
+                    <h3 class="filter-title">Location</h3>
+                    <div class="filter-options">
+                        <div class="filter-option">
+                            <input type="checkbox" id="new-york">
+                            <label for="new-york">New York</label>
+                        </div>
+                        <div class="filter-option">
+                            <input type="checkbox" id="san-francisco" checked>
+                            <label for="san-francisco">San Francisco</label>
+                        </div>
+                        <div class="filter-option">
+                            <input type="checkbox" id="los-angeles">
+                            <label for="los-angeles">Los Angeles</label>
+                        </div>
+                        <div class="filter-option">
+                            <input type="checkbox" id="chicago">
+                            <label for="chicago">Chicago</label>
+                        </div>
+                        <div class="filter-option">
+                            <input type="checkbox" id="remote-work" checked>
+                            <label for="remote-work">Remote Work</label>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="btn btn-primary" style="width: 100%;">Apply Filters</button>
+            </aside>
+
+            <!-- Jobs Listing -->
+            <div class="jobs-listing">
+                <div class="jobs-header">
+                    <div class="jobs-count">Showing 1-8 of 124 jobs</div>
+                    <div class="sort-options">
+                        <select>
+                            <option>Most Relevant</option>
+                            <option>Newest</option>
+                            <option>Highest Salary</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Job Card 1 -->
+                <div class="job-card featured">
+                    <div class="company-logo">
+                        <i class="fab fa-google"></i>
+                    </div>
+                    <div class="job-content">
+                        <div class="job-header">
+                            <div>
+                                <h3 class="job-title">Senior UX Designer <span class="job-badge">Featured</span></h3>
+                                <p class="job-company">Google</p>
+                                <div class="job-location">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                    <span>Mountain View, CA • Remote Available</span>
+                                </div>
+                            </div>
+                            <div class="salary">$120,000 - $150,000</div>
+                        </div>
+                        <div class="job-meta">
+                            <span class="job-tag">Full Time</span>
+                            <span class="job-tag">Senior Level</span>
+                            <span class="job-tag">Design</span>
+                        </div>
+                        <p class="job-description">We are looking for an experienced UX Designer to join our product team. You will be responsible for creating user-centered designs by understanding business requirements and user feedback.</p>
+                        <div class="job-footer">
+                            <div class="posted-date">Posted 2 days ago</div>
+                            <a href="single job.html" class="btn btn-primary">Apply Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Job Card 2 -->
+                <div class="job-card">
+                    <div class="company-logo">
+                        <i class="fab fa-microsoft"></i>
+                    </div>
+                    <div class="job-content">
+                        <div class="job-header">
+                            <div>
+                                <h3 class="job-title">Software Engineer</h3>
+                                <p class="job-company">Microsoft</p>
+                                <div class="job-location">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                    <span>Redmond, WA</span>
+                                </div>
+                            </div>
+                            <div class="salary">$110,000 - $140,000</div>
+                        </div>
+                        <div class="job-meta">
+                            <span class="job-tag">Full Time</span>
+                            <span class="job-tag">Mid Level</span>
+                            <span class="job-tag">Engineering</span>
+                        </div>
+                        <p class="job-description">Join our engineering team to develop cutting-edge software solutions. We're looking for passionate engineers with experience in cloud technologies and distributed systems.</p>
+                        <div class="job-footer">
+                            <div class="posted-date">Posted 5 days ago</div>
+                            <a href="single job.html" class="btn btn-primary">Apply Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Job Card 3 -->
+                <div class="job-card">
+                    <div class="company-logo">
+                        <i class="fab fa-apple"></i>
+                    </div>
+                    <div class="job-content">
+                        <div class="job-header">
+                            <div>
+                                <h3 class="job-title">Product Manager</h3>
+                                <p class="job-company">Apple</p>
+                                <div class="job-location">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                    <span>Cupertino, CA • Hybrid</span>
+                                </div>
+                            </div>
+                            <div class="salary">$130,000 - $160,000</div>
+                        </div>
+                        <div class="job-meta">
+                            <span class="job-tag">Full Time</span>
+                            <span class="job-tag">Senior Level</span>
+                            <span class="job-tag">Product</span>
+                        </div>
+                        <p class="job-description">We're seeking a Product Manager to drive the strategy and execution of our consumer products. You will work closely with engineering, design, and marketing teams.</p>
+                        <div class="job-footer">
+                            <div class="posted-date">Posted 1 week ago</div>
+                            <a href="single job.html" class="btn btn-primary">Apply Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Job Card 4 -->
+                <div class="job-card">
+                    <div class="company-logo">
+                        <i class="fas fa-hospital"></i>
+                    </div>
+                    <div class="job-content">
+                        <div class="job-header">
+                            <div>
+                                <h3 class="job-title">Registered Nurse</h3>
+                                <p class="job-company">MediCare Hospital</p>
+                                <div class="job-location">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                    <span>Boston, MA</span>
+                                </div>
+                            </div>
+                            <div class="salary">$65,000 - $85,000</div>
+                        </div>
+                        <div class="job-meta">
+                            <span class="job-tag">Full Time</span>
+                            <span class="job-tag">Mid Level</span>
+                            <span class="job-tag">Healthcare</span>
+                        </div>
+                        <p class="job-description">We are looking for a dedicated Registered Nurse to join our healthcare team. You will be responsible for providing high-quality patient care in a fast-paced environment.</p>
+                        <div class="job-footer">
+                            <div class="posted-date">Posted 3 days ago</div>
+                            <a href="single job.html" class="btn btn-primary">Apply Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Job Card 5 -->
+                <div class="job-card">
+                    <div class="company-logo">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <div class="job-content">
+                        <div class="job-header">
+                            <div>
+                                <h3 class="job-title">Financial Analyst</h3>
+                                <p class="job-company">Goldman Sachs</p>
+                                <div class="job-location">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                    <span>New York, NY</span>
+                                </div>
+                            </div>
+                            <div class="salary">$85,000 - $110,000</div>
+                        </div>
+                        <div class="job-meta">
+                            <span class="job-tag">Full Time</span>
+                            <span class="job-tag">Entry Level</span>
+                            <span class="job-tag">Finance</span>
+                        </div>
+                        <p class="job-description">Join our financial team to analyze market trends, prepare financial reports, and provide strategic recommendations to improve financial performance.</p>
+                        <div class="job-footer">
+                            <div class="posted-date">Posted 4 days ago</div>
+                            <a href="single job.html" class="btn btn-primary">Apply Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Job Card 6 -->
+                <div class="job-card">
+                    <div class="company-logo">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <div class="job-content">
+                        <div class="job-header">
+                            <div>
+                                <h3 class="job-title">High School Teacher</h3>
+                                <p class="job-company">Lincoln High School</p>
+                                <div class="job-location">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                    <span>Chicago, IL</span>
+                                </div>
+                            </div>
+                            <div class="salary">$45,000 - $65,000</div>
+                        </div>
+                        <div class="job-meta">
+                            <span class="job-tag">Full Time</span>
+                            <span class="job-tag">Mid Level</span>
+                            <span class="job-tag">Education</span>
+                        </div>
+                        <p class="job-description">We're seeking a passionate High School Teacher to join our faculty. You will be responsible for creating engaging lesson plans and fostering a positive learning environment.</p>
+                        <div class="job-footer">
+                            <div class="posted-date">Posted 1 week ago</div>
+                            <a href="single job.html" class="btn btn-primary">Apply Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Job Card 7 -->
+                <div class="job-card">
+                    <div class="company-logo">
+                        <i class="fas fa-paint-brush"></i>
+                    </div>
+                    <div class="job-content">
+                        <div class="job-header">
+                            <div>
+                                <h3 class="job-title">Graphic Designer</h3>
+                                <p class="job-company">Creative Agency Inc.</p>
+                                <div class="job-location">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                    <span>Remote</span>
+                                </div>
+                            </div>
+                            <div class="salary">$50,000 - $70,000</div>
+                        </div>
+                        <div class="job-meta">
+                            <span class="job-tag">Part Time</span>
+                            <span class="job-tag">Mid Level</span>
+                            <span class="job-tag">Design</span>
+                        </div>
+                        <p class="job-description">We're looking for a creative Graphic Designer to produce stunning visuals for our clients. You should have a strong portfolio and proficiency in design software.</p>
+                        <div class="job-footer">
+                            <div class="posted-date">Posted 2 days ago</div>
+                            <a href="single job.html" class="btn btn-primary">Apply Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Job Card 8 -->
+                <div class="job-card">
+                    <div class="company-logo">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <div class="job-content">
+                        <div class="job-header">
+                            <div>
+                                <h3 class="job-title">Frontend Developer</h3>
+                                <p class="job-company">TechStart</p>
+                                <div class="job-location">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                    <span>Austin, TX • Remote Available</span>
+                                </div>
+                            </div>
+                            <div class="salary">$75,000 - $95,000</div>
+                        </div>
+                        <div class="job-meta">
+                            <span class="job-tag">Full Time</span>
+                            <span class="job-tag">Mid Level</span>
+                            <span class="job-tag">Technology</span>
+                        </div>
+                        <p class="job-description">Join our development team to build responsive web applications. We're looking for developers with experience in React, Vue, or Angular and a passion for clean code.</p>
+                        <div class="job-footer">
+                            <div class="posted-date">Posted 6 days ago</div>
+                            <a href="single job.html" class="btn btn-primary">Apply Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Pagination -->
+        <div class="pagination">
+            <div class="pagination-item active">1</div>
+            <div class="pagination-item">2</div>
+            <div class="pagination-item">3</div>
+            <div class="pagination-item">4</div>
+            <div class="pagination-item">5</div>
+            <div class="pagination-item">Next</div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>CareerHub</h3>
+                    <p>Connecting talent with opportunity. Find your dream job or the perfect candidate with our platform.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>For Candidates</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Browse Jobs</a></li>
+                        <li><a href="#">Browse Categories</a></li>
+                        <li><a href="#">Candidate Dashboard</a></li>
+                        <li><a href="#">Job Alerts</a></li>
+                        <li><a href="#">My Bookmarks</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>For Employers</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Browse Candidates</a></li>
+                        <li><a href="#">Employer Dashboard</a></li>
+                        <li><a href="#">Add Job</a></li>
+                        <li><a href="#">Job Packages</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Contact Us</h3>
+                    <ul class="footer-links">
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Career Street, Job City</li>
+                        <li><i class="fas fa-phone"></i> +1 234 567 8900</li>
+                        <li><i class="fas fa-envelope"></i> info@careerhub.com</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2023 CareerHub. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Menu Toggle
+        const menuToggle = document.getElementById('menuToggle');
+        const navMenu = document.getElementById('navMenu');
+        
+        menuToggle.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+        });
+
+        // Job Card Animation on Scroll
+        const jobCards = document.querySelectorAll('.job-card');
+        
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.animation = 'fadeIn 0.5s ease forwards';
+                }
+            });
+        }, { threshold: 0.1 });
+        
+        jobCards.forEach(card => {
+            card.style.opacity = '0';
+            observer.observe(card);
+        });
+
+        // Filter functionality (basic implementation)
+        const filterOptions = document.querySelectorAll('.filter-option input');
+        
+        filterOptions.forEach(option => {
+            option.addEventListener('change', function() {
+                // In a real application, this would filter the job listings
+                console.log('Filter changed:', this.id, this.checked);
+            });
+        });
+    </script>
+</body>
+</html>
